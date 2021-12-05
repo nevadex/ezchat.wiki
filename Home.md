@@ -4,4 +4,4 @@ The subpages of this wiki include
 - Configuration
 - Usage
 
-Please contact me in any way to request a new page on this wiki.
+Please create an issue to request a new page on this wiki.
