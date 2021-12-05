@@ -6,6 +6,8 @@ Please check here before posting a suggestion.
 - [ ] Load more than 20 recent messages
 - [ ] Fix profanity filter
 - [ ] Chat encryption
+- [ ] Make banning automatically kick the user
+- [ ] Fix username updates on the client list
 
 ### rev 6:
 - [x] Config file
