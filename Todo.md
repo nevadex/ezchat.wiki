@@ -4,7 +4,7 @@ Please check here before posting a suggestion.
 - [x] Config file
 - [x] MOTD
 - [x] Fix ports
-- [ ] Secure admin
+- [x] Secure admin
 - [ ] Prepare repo
 - [x] Prepare app for release
 
