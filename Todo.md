@@ -2,12 +2,15 @@
 Please check here before posting a suggestion.
 
 ### rev 7:
+- [ ] OVERHAUL GUI!!!
 - [ ] Direct messaging
-- [ ] Load more than 20 recent messages
 - [ ] Fix profanity filter
-- [ ] Chat encryption
+- [ ] File transfer
+
+Small Fixes:
 - [ ] Make banning automatically kick the user
 - [ ] Fix username updates on the client list
+- [ ] Load more than 20 recent messages
 
 ### rev 6:
 - [x] Config file
