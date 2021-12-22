@@ -13,6 +13,7 @@ Small Fixes:
 - [ ] Load more than 20 recent messages
 
 ### rev 6:
+- [x]  
 - [x] Config file
 - [x] MOTD
 - [x] Fix ports
