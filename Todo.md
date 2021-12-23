@@ -8,8 +8,8 @@ Please check here before posting a suggestion.
 - [ ] File transfer
 
 Small Fixes:
-- [ ] Make banning automatically kick the user
-- [ ] Fix username updates on the client list
+- [x] Make banning automatically kick the user
+- [x] Fix username updates on the client list
 - [ ] Load more than 20 recent messages
 - [ ] Dark/light mode
 
