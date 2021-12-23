@@ -10,6 +10,7 @@ Please check here before posting a suggestion.
 Small Fixes:
 - [x] Make banning automatically kick the user
 - [x] Fix username updates on the client list
+- [ ] Add more admin controls
 - [ ] Load more than 20 recent messages
 - [ ] Dark/light mode
 
