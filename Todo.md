@@ -11,6 +11,7 @@ Small Fixes:
 - [ ] Make banning automatically kick the user
 - [ ] Fix username updates on the client list
 - [ ] Load more than 20 recent messages
+- [ ] Dark/light mode
 
 ### rev 6:
 - [x] Config file
