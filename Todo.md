@@ -1,7 +1,7 @@
 # Todo for EZchat
 Please check here before posting a suggestion.
 
-### rev 7:
+### v2.6:
 - [ ] OVERHAUL GUI!!!
 - [ ] Direct messaging
 - [ ] Fix profanity filter
@@ -14,7 +14,7 @@ Small Fixes:
 - [ ] Load more than 20 recent messages
 - [ ] Dark/light mode
 
-### rev 6:
+### rev 6 (2.6):
 - [x] Config file
 - [x] MOTD
 - [x] Fix ports
