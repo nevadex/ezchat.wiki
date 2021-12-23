@@ -1,7 +1,7 @@
 # Todo for EZchat
 Please check here before posting a suggestion.
 
-### v2.6:
+### v2.7:
 - [ ] OVERHAUL GUI!!!
 - [ ] Direct messaging
 - [ ] Fix profanity filter
