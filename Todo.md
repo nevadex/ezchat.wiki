@@ -10,7 +10,7 @@ Please check here before posting a suggestion.
 ### v2.7:
 - [ ] Fix profanity filter
 - [ ] Shrink binary size and extensions
-- [ ] Admin revamp
+- [x] Admin revamp
 - [ ] More caching and management
 
 Full changelog on the release page.
