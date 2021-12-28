@@ -1,19 +1,19 @@
 # Todo for EZchat
 Please check here before posting a suggestion.
+Full changelog on the respective release page.
 
 ### v2.8:
 - [ ] OVERHAUL GUI!!!
 - [ ] Dark/light mode
 - [ ] File transfer
 - [ ] Direct messaging
+- [ ] More caching and management
 
 ### v2.7:
 - [ ] Fix profanity filter
 - [ ] Shrink binary size and extensions
 - [x] Admin revamp
-- [ ] More caching and management
-
-Full changelog on the release page.
+- [ ] Automatic updating checking
 
 ### rev 6 (2.6):
 - [x] Config file
