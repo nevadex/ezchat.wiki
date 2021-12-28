@@ -10,12 +10,13 @@ This guide shows what each item is and what it does.
 
 For the `[basic]` section of the file.
 
-| Item       | Description                                                                    | Valid Data Type |
-|------------|--------------------------------------------------------------------------------|-----------------|
-| siteName   | Sets the name at the top of the website.                                       | String          |
-| siteTitle  | Sets the title of the website in the tab                                       | String          |
-| motd       | Sets the message of the day, under the name.<br>Leave empty to remove.         | String          |
-| escapeLink | Sets the link of the Escape button next to the name.<br>Leave empty to remove. | String (link)   |
+| Item       | Description                                                                      | Valid Data Type |
+|------------|----------------------------------------------------------------------------------|-----------------|
+| siteName   | Sets the name at the top of the website.                                         | String          |
+| siteTitle  | Sets the title of the website in the tab                                         | String          |
+| motd       | Sets the message of the day, under the name.<br>Leave empty to remove.           | String          |
+| escapeLink | Sets the link of the Escape button next to the name.<br>Leave empty to remove.   | String (link)   |
+| recentMsgs | Sets how many recent messages to load on connection.<br>Leave empty to load none.| Integer         |
 
 ## Admin
 
