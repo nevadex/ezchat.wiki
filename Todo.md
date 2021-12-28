@@ -1,19 +1,22 @@
 # Todo for EZchat
 Please check here before posting a suggestion.
 
-### v2.7:
+### v2.8:
 - [ ] OVERHAUL GUI!!!
+- [ ] Dark/light mode
+- [ ] File transfer
+
+### v2.7:
 - [ ] Direct messaging
 - [ ] Fix profanity filter
-- [ ] File transfer
 - [ ] Shrink binary size and extensions
+- [ ] Admin revamp
+- [ ] More caching and management
 
 Small Fixes:
 - [x] Make banning automatically kick the user
 - [x] Fix username updates on the client list
-- [ ] Add more admin controls
 - [ ] Load more than 20 recent messages
-- [ ] Dark/light mode
 
 ### rev 6 (2.6):
 - [x] Config file
