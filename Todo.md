@@ -6,6 +6,7 @@ Please check here before posting a suggestion.
 - [ ] Direct messaging
 - [ ] Fix profanity filter
 - [ ] File transfer
+- [ ] Shrink binary size and extensions
 
 Small Fixes:
 - [x] Make banning automatically kick the user
