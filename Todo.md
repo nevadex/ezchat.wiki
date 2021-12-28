@@ -5,9 +5,9 @@ Please check here before posting a suggestion.
 - [ ] OVERHAUL GUI!!!
 - [ ] Dark/light mode
 - [ ] File transfer
+- [ ] Direct messaging
 
 ### v2.7:
-- [ ] Direct messaging
 - [ ] Fix profanity filter
 - [ ] Shrink binary size and extensions
 - [ ] Admin revamp
