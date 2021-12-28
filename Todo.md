@@ -13,10 +13,7 @@ Please check here before posting a suggestion.
 - [ ] Admin revamp
 - [ ] More caching and management
 
-Small Fixes:
-- [x] Make banning automatically kick the user
-- [x] Fix username updates on the client list
-- [ ] Load more than 20 recent messages
+Full changelog on the release page.
 
 ### rev 6 (2.6):
 - [x] Config file
