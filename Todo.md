@@ -13,7 +13,7 @@ Full changelog on the respective release page.
 - [ ] Fix profanity filter
 - [ ] Shrink binary size and extensions
 - [x] Admin revamp
-- [ ] Automatic updating checking
+- [x] Automatic updating checking
 
 ### rev 6 (2.6):
 - [x] Config file
