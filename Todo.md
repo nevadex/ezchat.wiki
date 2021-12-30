@@ -11,7 +11,6 @@ Full changelog on the respective release page.
 
 ### v2.7:
 - [x] Fix profanity filter
-- [ ] Shrink binary size and extensions
 - [x] Admin revamp
 - [x] Automatic updating checking
 
