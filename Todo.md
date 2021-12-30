@@ -10,7 +10,7 @@ Full changelog on the respective release page.
 - [ ] More caching and management
 
 ### v2.7:
-- [ ] Fix profanity filter
+- [x] Fix profanity filter
 - [ ] Shrink binary size and extensions
 - [x] Admin revamp
 - [x] Automatic updating checking
