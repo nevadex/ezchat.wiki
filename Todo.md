@@ -4,7 +4,7 @@ Full changelog on the respective release page.
 
 ### v2.8:
 - [ ] OVERHAUL GUI!!!
-- [ ] Dark/light mode
+- [x] Dark/light mode
 - [ ] File transfer
 - [ ] Direct messaging
 - [ ] More caching and management
