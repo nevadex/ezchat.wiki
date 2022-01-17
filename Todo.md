@@ -6,8 +6,7 @@ Full changelog on the respective release page.
 - [ ] OVERHAUL GUI!!!
 - [x] Dark/light mode
 - [ ] File transfer
-- [ ] Direct messaging
-- [ ] More caching and management
+- [ ] Pinging/tagging
 
 ### v2.7:
 - [x] Fix profanity filter
