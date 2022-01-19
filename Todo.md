@@ -2,11 +2,16 @@
 Please check here before posting a suggestion.
 Full changelog on the respective release page.
 
-### v2.8:
+### [MESSAGE UPDATE] v2.9:
+- [ ] Pinging/tagging
+- [ ] Direct messaging
+- [ ] Deleting/editing messages
+
+### [GUI UPDATE] v2.8:
 - [ ] OVERHAUL GUI!!!
 - [x] Dark/light mode
 - [ ] File transfer
-- [ ] Pinging/tagging
+- [ ] CLI arguments
 
 ### v2.7:
 - [x] Fix profanity filter
