@@ -2,13 +2,13 @@
 Please check here before posting a suggestion.
 Full changelog on the respective release page.
 
-### [MESSAGE UPDATE] v2.9:
+### v2.9:
 - [ ] Better message gui
 - [ ] Pinging/tagging
 - [ ] Direct messaging
 - [ ] Deleting/editing messages
 
-### [GUI UPDATE] v2.8:
+### v2.8:
 - [ ] OVERHAUL GUI!!!
 - [x] Dark/light mode
 - [ ] File transfer
