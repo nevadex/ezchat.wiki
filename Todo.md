@@ -9,10 +9,10 @@ Full changelog on the respective release page.
 - [ ] Deleting/editing messages
 
 ### v2.8:
-- [ ] OVERHAUL GUI!!!
+- [x] OVERHAUL GUI!!!
 - [x] Dark/light mode
 - [ ] File transfer
-- [ ] CLI arguments
+- [x] CLI arguments
 
 ### v2.7:
 - [x] Fix profanity filter
