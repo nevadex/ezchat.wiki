@@ -4,6 +4,8 @@ The configuration file is at `publish/admin/config.toml`
 This file controls most aspects of EZchat and allows you to customize them.
 This guide shows what each item is and what it does.
 
+> v2.7
+
 ---
 
 ## Basic
