@@ -13,6 +13,7 @@ Full changelog on the respective release page.
 - [x] Dark/light mode
 - [ ] File transfer
 - [x] CLI arguments
+- [x] Render links and images
 
 ### v2.7:
 - [x] Fix profanity filter
