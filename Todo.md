@@ -9,7 +9,7 @@ Full changelog on the respective release page.
 - [ ] Deleting/editing messages
 
 ### v2.8:
-- [x] OVERHAUL GUI!!!
+- [x] style gui
 - [x] Dark/light mode
 - [ ] File transfer
 - [x] CLI arguments
