@@ -8,6 +8,7 @@ Full changelog on the respective release page.
 - [ ] Direct messaging
 - [ ] Deleting/editing messages
 - [ ] OTP authentication
+- [ ] Improve old code (msglog,banlist,etc)
 
 ### v2.8:
 - [x] style gui
