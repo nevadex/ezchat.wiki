@@ -8,4 +8,4 @@ Toggling the filter off will un-censor the text.
 
 This filter is a **lazy** filter. It will censor words like "class" in an effort to censor as many variations of swears there are.
 
-> Note: It is known that the filter is buggy when involved with Show UIDs. This will be fixed in a future update.
+> Note: It is known that the filter is buggy when involved with Show UIDs. This was fixed in v2.8
