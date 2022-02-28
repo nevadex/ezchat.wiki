@@ -7,11 +7,12 @@ Full changelog on the respective release page.
 - [ ] Pinging/tagging
 - [ ] Direct messaging
 - [ ] Deleting/editing messages
+- [ ] OTP authentication
 
 ### v2.8:
 - [x] style gui
 - [x] Dark/light mode
-- [ ] File transfer
+- [x] File transfer
 - [x] CLI arguments
 - [x] Render links and images
 
