@@ -21,7 +21,7 @@ Full changelog on the respective release page.
 - [x] Admin revamp
 - [x] Automatic updating checking
 
-### rev 6 (2.6):
+### 2.6 (rev 6):
 - [x] Config file
 - [x] MOTD
 - [x] Fix ports
