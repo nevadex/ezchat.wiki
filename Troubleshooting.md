@@ -16,7 +16,11 @@ In the event that EZchat is having errors, check here and follow some basic trou
 - Identify the certificate is good with above command
 - Run ezchat again
 
-If issue still persists, check out [this issue](https://github.com/dotnet/aspnetcore/issues/13565)
+If the issue still persists, check out [this issue](https://github.com/dotnet/aspnetcore/issues/13565)
+
+**`Unable to connect` errors when connecting from outside of local network**  
+Configure [port forwarding](https://github.com/nevadex/ezchat/wiki/Port-Forwarding).  
+If issue still persists, contact your router support or ISP.
 
 ## FS Errors
 If errors that stem from file system operations occur, your best choice of action is to reset the file system.
